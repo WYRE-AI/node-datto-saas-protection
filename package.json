@@ -74,7 +74,7 @@
     "tsup": "^8.0.1",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.75.0",
-    "vitest": "^4.1.9"
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "npm@^11": "^11.21.3",
